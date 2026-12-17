@@ -1,3 +1,26 @@
+# Square-root-of-two upper coefficient for triangle-free graph coloring
+
+## Original statement
+
+For each integer $n\ge 2$, let
+$$
+f(n)=\max\{\chi(G): G\text{ is triangle-free and has exactly }n\text{ vertices}\}.
+$$
+Is it true that for every $\varepsilon>0$ and all sufficiently large $n$,
+$$
+f(n)\le(\sqrt{2}+\varepsilon)\sqrt{\frac{n}{\log n}}?
+$$
+
+## Source or original work
+
+Wouter Cames van Batenburg, discussion of Erdős Problem 1104, post 1502, 27 October 2025.
+
+## Definitions and assumptions
+
+Graphs are finite, simple, and undirected. The notation $\chi(G)$ denotes the ordinary vertex chromatic number. The logarithm is natural, and the asymptotic comparison takes place in $\mathbb{R}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
